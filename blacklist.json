@@ -1,0 +1,11 @@
+{
+  "blacklist": [
+    "AIA",
+    "BEAT",
+    "AIOT",
+    "我踏马来了",
+    "龙虾"
+  ],
+  "whitelist": [],
+  "sector_override": {}
+}
